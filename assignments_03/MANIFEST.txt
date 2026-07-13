@@ -1,0 +1,33 @@
+Python 200 - Week 3 Assignment
+
+Required code:
+- warmup_03.py
+- project_03.py
+- outputs/
+
+Bundled data:
+- spambase.csv
+  UCI Spambase dataset, 4,601 emails, 57 numeric features, one spam label.
+  Citation: Hopkins, Reeber, Forman, & Suermondt (1999), UCI ML Repository.
+  DOI: 10.24432/C53G6X
+
+Generated warmup outputs:
+- knn_confusion_matrix.png
+- sample_digits.png
+- pca_2d_projection.png
+- pca_variance_explained.png
+- pca_reconstructions.png
+
+Generated project outputs:
+- word_freq_free_boxplot.png
+- char_freq_exclamation_boxplot.png
+- capital_run_length_total_boxplot.png
+- spambase_pca_variance_explained.png
+- best_model_confusion_matrix.png
+- feature_importances.png
+
+Run from the repository root:
+  python3 assignments_03/warmup_03.py
+  python3 assignments_03/project_03.py
+
+Both scripts were executed successfully in the completion environment.
