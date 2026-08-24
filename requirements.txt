@@ -45,3 +45,6 @@ pgvector
 
 # --- AI Agents (Week 7) ---
 smolagents
+
+# --- Cloud data (Week 9) ---
+supabase
