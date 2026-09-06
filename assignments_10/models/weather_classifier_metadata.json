@@ -1,0 +1,37 @@
+{
+  "python_version": "3.12.13",
+  "sklearn_version": "1.9.0",
+  "features": [
+    "temperature_2m_max",
+    "temperature_2m_min",
+    "precipitation_sum",
+    "wind_speed_10m_max"
+  ],
+  "best_params": {
+    "clf__C": 100.0
+  },
+  "best_cv_auc": 0.857,
+  "test_auc": 0.877,
+  "city": "Charlotte, North Carolina",
+  "latitude": 35.23,
+  "longitude": -80.84,
+  "date_range": {
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "data_source": "Open-Meteo API (local cache)",
+  "label": "good_for_running",
+  "label_thresholds": {
+    "temperature_2m_max": "7 to 26 deg C (inclusive)",
+    "temperature_2m_min": "at least 0 deg C",
+    "precipitation_sum": "less than 3.0 mm",
+    "wind_speed_10m_max": "less than 30 km/h"
+  },
+  "good_for_running_fraction": 0.3863,
+  "test_confusion_matrix": {
+    "true_negatives": 39,
+    "false_positives": 6,
+    "false_negatives": 7,
+    "true_positives": 21
+  }
+}
