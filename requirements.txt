@@ -45,3 +45,7 @@ pgvector
 
 # --- AI Agents (Week 7) ---
 smolagents
+
+# --- Cloud ETL pipelines (Weeks 9-11) ---
+supabase
+joblib
